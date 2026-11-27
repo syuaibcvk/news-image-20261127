@@ -11,11 +11,11 @@ A one-image newspaper front page summing up the world news of Friday
 The lead story is a drone attack in Kuwait that killed two Italian defence
 technicians, with blame attributed explicitly and Tehran's denial shown.
 Around it sit six short panels — an EU summit without a budget or Ukraine-loan
-deal, attributed Ukraine diplomacy warnings, CPTPP accession talks, a Delhi
-cyber-fraud rescue, a deadly attack in Niger, and a US Thanksgiving storm —
-plus a brief on Chinese landing drills near Taiwan. Claims that were not
-independently confirmed are shown as attributed claims, with Reuters and AP
-reports dated 27 November 2026 named in the image source line.
+deal, Zelensky's mass-strike warning, CPTPP accession talks, a Delhi
+cyber-fraud rescue, a deadly attack in Niger, and a US East Coast storm
+reported on Friday — plus a brief on Chinese landing drills near Taiwan.
+Claims that were not independently confirmed are shown as attributed claims,
+with reports dated 27 November 2026 named in the image source line.
 
 ## Run
 
